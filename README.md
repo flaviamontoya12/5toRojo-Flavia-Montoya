@@ -202,3 +202,44 @@ Algoritmo PromedioNotasEstudiante
     FinSi
 
 FinAlgoritmo
+
+
+
+clase 13/11
+circuito que gira infinitamente en tinker card 
+
+codigo usado:
+#include <Servo.h>
+
+Servo myservo;
+
+const int ledRojo = 7;
+const int ledVerde = 8;
+
+void setup() {
+  myservo.attach(9);
+  pinMode(ledRojo, OUTPUT);
+  pinMode(ledVerde, OUTPUT);
+}
+
+void loop() {
+  // Sentido horario -> Enciende LED Verde
+  digitalWrite(ledVerde, HIGH);
+  digitalWrite(ledRojo, LOW);
+  for (int pos = 0; pos <= 180; pos += 1) {
+    myservo.write(pos);
+    delay(15);
+  }
+
+  // Sentido antihorario -> Enciende LED Rojo
+  digitalWrite(ledVerde, LOW);
+  digitalWrite(ledRojo, HIGH);
+  for (int pos = 180; pos >= 0; pos -= 1) {
+    myservo.write(pos);
+    delay(15);
+  }
+}
+
+
+link del circuito:
+https://www.tinkercad.com/things/gQyjz0pxGxd-actividad-1311
