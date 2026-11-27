@@ -243,3 +243,9 @@ void loop() {
 
 link del circuito:
 https://www.tinkercad.com/things/gQyjz0pxGxd-actividad-1311
+
+
+clase del 20 y 27/11
+circuito en tinkercad con leds
+en este circuito teniamos que hacer que las leds dependiendo de su color prendieran con los diferentes toques del boton mientras gura cada 90 grados
+link del circuito en tinkercad: https://www.tinkercad.com/things/7mLrjJdZVlF-amazing-uusam
